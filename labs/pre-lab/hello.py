@@ -1,2 +1,2 @@
 print("Hello, CP125")
-print("My name is wana.")
+print("My name is Wana.")
